@@ -1,3 +1,6 @@
+//Another small Immersive Combat fix to make sweep display like all other weapon stats. 
+//No weird line break or indent. It looks way nicer to say the least.
+
 #loader mixin
 #sideonly client
 
