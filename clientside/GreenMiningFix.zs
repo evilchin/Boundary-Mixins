@@ -1,3 +1,6 @@
+//Reformats the mining tooltip from insightful tooltips to be blue instead of green. 
+//I use blue formatting in Boundary for all tooltips, so that's why I wrote this.
+
 #loader mixin
 #sideonly client
 
