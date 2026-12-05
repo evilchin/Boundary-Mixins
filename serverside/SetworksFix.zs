@@ -13,12 +13,12 @@ zenClass MixinSetworksCraftTweakerBridge {
     #mixin Static
     #mixin Inject
     #{
-#        method: "installRecorder",
-#        at: {
-#            value: "HEAD"
-#        },
-#        cancellable: true
-#    }
+    #    method: "installRecorder",
+    #    at: {
+    #        value: "HEAD"
+    #    },
+    #    cancellable: true
+    #}
     function skipInstallRecorder(ci as CallbackInfo) as void {
         ci.cancel();
     }
