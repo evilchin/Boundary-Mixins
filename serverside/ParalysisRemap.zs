@@ -1,3 +1,6 @@
+//Remaps the paraylsis chance attribute in Hyxcate to cause EBWizardry's Paralyze instead of Hyxcate's
+//Hyxcate's paralyze is kinda BS, so that's why I changed this.
+
 #loader mixin
 
 import native.net.minecraft.potion.Potion;
