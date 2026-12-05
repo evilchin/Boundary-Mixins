@@ -1,3 +1,6 @@
+//Reformats some Immersive Combat 1.12 weapon stats to show decimal points in the hudredths spot. 
+//So 1.45 attack speed wont convert to 1.5 on the tooltip, and instead list as 1.45. 
+
 #loader mixin
 #sideonly client
 
