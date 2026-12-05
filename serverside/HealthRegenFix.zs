@@ -2,7 +2,6 @@
 //This looks really weird on the hud. So I've changed it so it's staggered to heal the config'ed amount (default 5%)
 //every second or 20 ticks accumulated instead. It looks way better this way for players.
 
-
 #loader mixin
 
 import native.net.minecraft.entity.player.EntityPlayerMP;
