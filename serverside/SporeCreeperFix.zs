@@ -1,5 +1,6 @@
 //Prevent Spore Creepers from NetherEX from griefing blocks.
-//Changed this because they infect other nether mobs and which causes them to cascade into blowing up all neighboring areas near where they spawn.
+//Changed this because they infect other nether mobs to spawn more and more of them.
+//Thus they'll blow up and grief the entire nether from spreading their sickness or whatever.
 
 #loader mixin
 
