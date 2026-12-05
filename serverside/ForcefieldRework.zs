@@ -1,3 +1,7 @@
+//Changes to forcefield spell from EBWizardry (by Electroblob77) to instead put fear on mobs instead of pushing them around and stuff.
+//I like this version better because pushing mobs around can cause issues to say the least...
+//And it functions like the most based destiny super! It's Saint 14 Ward of Dawn! Gotta make some more improvements though.
+
 #loader mixin
 
 import native.electroblob.wizardry.entity.construct.EntityForcefield;
