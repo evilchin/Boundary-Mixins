@@ -1,3 +1,5 @@
+//Turns a logging option in SetWorks off, as it starts early or something and freaks zenutils out.
+
 #loader mixin
 
 import mixin.CallbackInfo;
