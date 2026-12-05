@@ -1,3 +1,7 @@
+//Compat for Dynamic Surroundings HUDs and Dynamic Stealth. 
+//Dynamic stealth's custom crosshair replaces the regular crosshair, which doesn't let the clock and compass hud work with DSHuds.
+//We do a little trickery and trolling to bring it back ;)
+
 #loader mixin
 
 import native.net.minecraftforge.client.event.RenderGameOverlayEvent;
