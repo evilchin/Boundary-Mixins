@@ -20,9 +20,9 @@ zenClass MixinAITargetEdit {
     #mixin Static
     #mixin Inject
     #{
-        #method: "isSuitableTarget(Lnet/minecraft/entity/EntityLiving;Lnet/minecraft/entity/EntityLivingBase;)Z",
-        #at: { value: "HEAD" },
-        #cancellable: true
+	#	method: "isSuitableTarget(Lnet/minecraft/entity/EntityLiving;Lnet/minecraft/entity/EntityLivingBase;)Z",
+    #	at: { value: "HEAD" },
+    #	cancellable: true
     #}
     function allowPotionControlledTargeting(attacker as EntityLiving, target as EntityLivingBase, cir as CallbackInfoReturnable) as void {
         val mindTrick = Potion.getPotionFromResourceLocation("ebwizardry:mind_trick");
