@@ -1,4 +1,4 @@
-//Reformats some Immersive Combat 1.12 weapon stats to show decimal points in the hudredths spot. 
+//Reformats some Immersive Combat (by Burgggy) weapon stats to show decimal points into the hundredths place. 
 //So 1.45 attack speed wont convert to 1.5 on the tooltip, and instead list as 1.45. 
 
 #loader mixin
