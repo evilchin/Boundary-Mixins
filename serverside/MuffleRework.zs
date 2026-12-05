@@ -1,3 +1,5 @@
+//Cool Compat with Dynamic Stealth and EBWizardry. Makes muffle make you 50% harder to see (doesn't really do anything before this).
+//There is a noise reduction attribute, but it doesn't seem to do much or work. So this is the next best step!
 
 #loader mixin
 
@@ -23,7 +25,7 @@ zenClass MixinWizardryMuffle {
         potion.registerPotionAttributeModifier(
             Attributes.VISIBILITY_REDUCTION,
             "d1e6f3b2-7a41-4c85-9e12-6b3f8a2d501c",
-            1.0,
+            0.5,
             1
         );
     }
