@@ -1,4 +1,4 @@
-//Compat for Dynamic Surroundings HUDs and Dynamic Stealth. 
+//Compat for Dynamic Surroundings HUDs (by OreCruncher) and Dynamic Stealth (by Laike Endaril). 
 //Dynamic stealth's custom crosshair replaces the regular crosshair, which doesn't let the clock and compass hud work with DSHuds.
 //We do a little trickery and trolling to bring it back ;)
 
