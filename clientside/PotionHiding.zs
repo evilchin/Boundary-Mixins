@@ -1,3 +1,6 @@
+//Hides potion effects that don't give off particles from the StatusWorks effect hud (by Mahghuuuls).
+//If you don't do this then set bonus potion effects will always be there.
+
 #loader mixin
 #sideonly client
 
