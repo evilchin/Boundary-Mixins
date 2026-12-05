@@ -1,3 +1,6 @@
+//Prevent Spore Creepers from NetherEX from griefing blocks.
+//Changed this because they infect other nether mobs and can cascade into blowing up neighboring areas from where they spawn.
+
 #loader mixin
 
 import mixin.CallbackInfo;
