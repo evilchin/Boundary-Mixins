@@ -1,3 +1,6 @@
+//Another Dynamic Stealth fix. Prevents mobs from targetting players when they have certain effects that should mess up their AI.
+//Super easy to add more effects if you want more from other mobs.
+
 #loader mixin
 
 import native.net.minecraft.entity.Entity;
