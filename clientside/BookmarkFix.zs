@@ -1,3 +1,5 @@
+//Removes the bookmark button (in the bottom left corner) for JEI in your inventory. That's it lol.
+
 #loader mixin
 #sideonly client
 
