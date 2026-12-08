@@ -9,8 +9,7 @@
 #{
 #     targets:"bettercombat.mod.client.EventHandlersClient"
 #}
-
-zenClass MixinBetterCombatSweep {
+zenClass MixinSweepStatDisplay {
     #mixin ModifyConstant
     #{
     #    method: "updateBetterCombatTooltipHigh",
