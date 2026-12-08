@@ -16,7 +16,7 @@ import mixin.CallbackInfoReturnable;
 #{
 #    targets: "com.fantasticsource.dynamicstealth.server.ai.edited.AITargetEdit"
 #}
-zenClass MixinAITargetEdit {
+zenClass MixinNoTargettingPotions {
     #mixin Static
     #mixin Inject
     #{
@@ -35,14 +35,11 @@ zenClass MixinAITargetEdit {
 			
 		if (!blacklist) return;
 
-        // Never allow these mobs to target players.
         if (target instanceof EntityPlayer) {
             cir.setReturnValue(false);
             return;
         }
 
-        // Reproduce the original checks, intentionally omitting
-        // the EntityThreatData.isPassive(attacker) rejection.
         if (target == null
             || target == attacker
             || !target.isEntityAlive()
