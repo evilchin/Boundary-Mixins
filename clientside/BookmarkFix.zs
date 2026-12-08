@@ -1,5 +1,6 @@
 //Removes the bookmark button (in the bottom left corner) for JEI in your inventory. That's it lol.
 
+
 #loader mixin
 #sideonly client
 
@@ -9,8 +10,8 @@ import mixin.Operation;
 
 #mixin Mixin
 #{targets: "mezz.jei.gui.overlay.bookmarks.BookmarkOverlay"}
-zenClass MixinBookmarkOverlay {
 
+zenClass MixinBookmarkOverlay {
     #mixin WrapOperation
     #{
     #    method: "drawScreen",
@@ -28,8 +29,7 @@ zenClass MixinBookmarkOverlay {
         operation as Operation
     ) as void {
     }
-	
-	
+
     #mixin WrapOperation
     #{
     #    method: "drawTooltips",
