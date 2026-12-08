@@ -1,6 +1,7 @@
 //Cool Compat with Dynamic Stealth and EBWizardry. Makes muffle make you 50% harder to see (doesn't really do anything before this).
 //There is a noise reduction attribute, but it doesn't seem to do much or work. So this is the next best step!
 
+
 #loader mixin
 
 import native.net.minecraft.potion.Potion;
@@ -12,8 +13,8 @@ import mixin.CallbackInfo;
 #{
 #    targets: "electroblob.wizardry.registry.WizardryPotions"
 #}
-zenClass MixinWizardryMuffle {
 
+zenClass MixinWizardryMuffle {
     #mixin Static
     #mixin Inject
     #{
