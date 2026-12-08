@@ -21,7 +21,6 @@ zenClass MixinInsightfulTooltips {
     #    },
     #    index: 0
     #}
-
     function changeMiningSpeedFormat(format as string) as string {
         if (format == "§2 %.1f Mining Speed") {
             return "§9 %.2f Mining Speed";
