@@ -1,13 +1,16 @@
 //Reformats some Immersive Combat (by Burgggy) weapon stats to show decimal points into the hundredths place. 
 //So 1.45 attack speed wont convert to 1.5 on the tooltip, and instead list as 1.45. 
 
+
 #loader mixin
 #sideonly client
 
 #mixin Mixin
-#{targets:"bettercombat.mod.client.EventHandlersClient"}
-zenClass MixinBetterCombatAttackSpeed {
+#{
+#     targets:"bettercombat.mod.client.EventHandlersClient"
+#}
 
+zenClass MixinBetterCombatAttackSpeed {
     #mixin Static
     #mixin ModifyArg
     #{
@@ -22,7 +25,6 @@ zenClass MixinBetterCombatAttackSpeed {
         if (format == "%.1f") {
             return "%.2f";
         }
-
         return format;
     }
 
@@ -40,7 +42,6 @@ zenClass MixinBetterCombatAttackSpeed {
         if (format == "%.1f") {
             return "%.2f";
         }
-
         return format;
     }
 }
