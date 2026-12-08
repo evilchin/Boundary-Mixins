@@ -13,14 +13,14 @@ zenClass MixinAttackStatsDisplay {
     #mixin Static
     #mixin ModifyArg
     #{
-    #    method: "reformatDamageString",
+    #    method: "reformatAttackString",
     #    at: {
     #        value: "INVOKE",
     #        target: "Ljava/lang/String;format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;"
     #    },
     #    index: 0
     #}
-    function changeAttackFormat(format as string) as string {
+    function changeAttackDamageFormat(format as string) as string {
         if (format == "%.1f") {
             return "%.2f";
         }
@@ -30,14 +30,14 @@ zenClass MixinAttackStatsDisplay {
     #mixin Static
     #mixin ModifyArg
     #{
-    #    method: "reformatSpeedString",
+    #    method: "updateBetterCombatTooltipHigh",
     #    at: {
     #        value: "INVOKE",
     #        target: "Ljava/lang/String;format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;"
     #    },
     #    index: 0
     #}
-    function changeSpeedFormat(format as string) as string {
+    function changeAttackSpeedFormat(format as string) as string {
         if (format == "%.1f") {
             return "%.2f";
         }
