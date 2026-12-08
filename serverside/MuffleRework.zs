@@ -13,6 +13,7 @@ import mixin.CallbackInfo;
 #    targets: "electroblob.wizardry.registry.WizardryPotions"
 #}
 zenClass MixinWizardryMuffle {
+
     #mixin Static
     #mixin Inject
     #{
