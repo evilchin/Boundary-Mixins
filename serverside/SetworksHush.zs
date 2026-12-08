@@ -1,5 +1,6 @@
 //Turns a logging option in SetWorks off, as it starts too early and freaks zenutils out.
 
+
 #loader mixin
 
 import mixin.CallbackInfo;
@@ -8,8 +9,7 @@ import mixin.CallbackInfo;
 #{
 #    targets: "com.mahghuuuls.setworks.compat.crafttweaker.CraftTweakerBridge"
 #}
-zenClass MixinSetworksCraftTweakerBridge {
-
+zenClass MixinSetworksHush {
     #mixin Static
     #mixin Inject
     #{
