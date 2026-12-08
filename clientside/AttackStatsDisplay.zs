@@ -9,19 +9,18 @@
 #{
 #     targets:"bettercombat.mod.client.EventHandlersClient"
 #}
-
-zenClass MixinBetterCombatAttackSpeed {
+zenClass MixinAttackStatsDisplay {
     #mixin Static
     #mixin ModifyArg
     #{
-    #    method: "reformatAttackString",
+    #    method: "reformatDamageString",
     #    at: {
     #        value: "INVOKE",
     #        target: "Ljava/lang/String;format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;"
     #    },
     #    index: 0
     #}
-    function changeNormalAttackFormat(format as string) as string {
+    function changeAttackFormat(format as string) as string {
         if (format == "%.1f") {
             return "%.2f";
         }
@@ -31,14 +30,14 @@ zenClass MixinBetterCombatAttackSpeed {
     #mixin Static
     #mixin ModifyArg
     #{
-    #    method: "updateBetterCombatTooltipHigh",
+    #    method: "reformatSpeedString",
     #    at: {
     #        value: "INVOKE",
     #        target: "Ljava/lang/String;format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;"
     #    },
     #    index: 0
     #}
-    function changeCustomWeaponFormat(format as string) as string {
+    function changeSpeedFormat(format as string) as string {
         if (format == "%.1f") {
             return "%.2f";
         }
