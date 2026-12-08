@@ -2,6 +2,7 @@
 //Dynamic stealth's custom crosshair replaces the regular crosshair, which doesn't let the clock and compass hud work with DSHuds.
 //We do a little trickery and trolling to bring it back ;)
 
+
 #loader mixin
 
 import native.net.minecraftforge.client.event.RenderGameOverlayEvent;
@@ -10,8 +11,7 @@ import mixin.Operation;
 
 #mixin Mixin
 #{targets:"org.orecruncher.dshuds.hud.CompassHUD"}
-zenClass MixinDSHuds {
-
+zenClass MixinReturnDSHuds {
     #mixin Static
     #mixin WrapOperation
     #{
@@ -23,11 +23,9 @@ zenClass MixinDSHuds {
     #}
     function allowHotbarRender(event as RenderGameOverlayEvent.Pre, original as Operation) as ElementType {
         var element as ElementType = original.call(event) as ElementType;
-
         if (element == ElementType.HOTBAR) {
             return ElementType.CROSSHAIRS;
         }
-
         return element;
     }
 }
