@@ -2,6 +2,7 @@
 //Dynamic Stealth causes mutant creepers to be removed when they do their jump attack due to spaghetti blah blah blah.
 //All you need to know is this prevents them from getting silently removed.
 
+
 #loader mixin
 
 import native.net.minecraft.world.Explosion;
@@ -12,7 +13,6 @@ import mixin.CallbackInfo;
 #mixin Mixin
 #{targets:"com.fantasticsource.dynamicstealth.DynamicStealth"}
 zenClass MixinDynamicStealth {
-
     #mixin Static
     #mixin Inject
     #{
