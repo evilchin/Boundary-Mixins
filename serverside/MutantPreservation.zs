@@ -11,8 +11,10 @@ import native.chumbanotz.mutantbeasts.entity.mutant.MutantCreeperEntity;
 import mixin.CallbackInfo;
 
 #mixin Mixin
-#{targets:"com.fantasticsource.dynamicstealth.DynamicStealth"}
-zenClass MixinDynamicStealth {
+#{
+#     targets:"com.fantasticsource.dynamicstealth.DynamicStealth"
+#}
+zenClass MixinMutantPreservation {
     #mixin Static
     #mixin Inject
     #{
@@ -25,7 +27,6 @@ zenClass MixinDynamicStealth {
     function preventMutantCreeperKamikazeDeath(event as ExplosionEvent, x as CallbackInfo) as void {
         var explosion as Explosion = event.getExplosion();
         var exploder = explosion.getExplosivePlacedBy();
-
         if (exploder instanceof MutantCreeperEntity) {
             x.cancel();
         }
