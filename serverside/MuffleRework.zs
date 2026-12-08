@@ -13,7 +13,6 @@ import mixin.CallbackInfo;
 #{
 #    targets: "electroblob.wizardry.registry.WizardryPotions"
 #}
-
 zenClass MixinWizardryMuffle {
     #mixin Static
     #mixin Inject
@@ -23,7 +22,6 @@ zenClass MixinWizardryMuffle {
     #}
     function addMuffleNoiseReduction(registry as IForgeRegistry, name as string, potion as Potion, ci as CallbackInfo) as void {
         if (name != "muffle") return;
-
         potion.registerPotionAttributeModifier(
             Attributes.VISIBILITY_REDUCTION,
             "d1e6f3b2-7a41-4c85-9e12-6b3f8a2d501c",
