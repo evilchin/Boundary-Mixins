@@ -12,7 +12,7 @@ import mixin.Operation;
 #{
 #    targets: "mezz.jei.gui.overlay.bookmarks.BookmarkOverlay"
 #}
-zenClass MixinBookmarkOverlay {
+zenClass MixinRemoveBookmarkButton {
     #mixin WrapOperation
     #{
     #    method: "drawScreen",
