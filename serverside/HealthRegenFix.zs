@@ -34,7 +34,8 @@ zenClass MixinJAFSRecovery {
 
             data.setFloat("jafs_recovery_pending", 0.0F);
             data.setInteger("jafs_recovery_ticks", 0);
-        } else {
+        } 
+        else {
             data.setFloat("jafs_recovery_pending", pending);
             data.setInteger("jafs_recovery_ticks", ticks);
         }
