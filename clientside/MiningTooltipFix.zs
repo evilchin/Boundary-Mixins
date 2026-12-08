@@ -9,7 +9,7 @@
 #{
 #     targets:"com.hom.insightful_tooltips.events.ModTooltipEvents"
 #}
-zenClass MixinInsightfulTooltips {
+zenClass MixinMiningTooltipFix {
     #mixin Static
     #mixin ModifyArg
     #{
