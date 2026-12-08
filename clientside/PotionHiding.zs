@@ -12,8 +12,7 @@ import mixin.Operation;
 #{
 #    targets: "com.mahghuuuls.statusworks.client.PotionEntries"
 #}
-
-zenClass MixinStatusWorksPotionEntries {
+zenClass MixinPotionHiding {
     #mixin WrapOperation
     #{
     #    method: "shown",
