@@ -30,5 +30,3 @@ zenClass MixinWizardryMuffle {
         );
     }
 }
-
-//mistcloak
