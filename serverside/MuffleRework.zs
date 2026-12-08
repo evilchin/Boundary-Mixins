@@ -13,14 +13,14 @@ import mixin.CallbackInfo;
 #{
 #    targets: "electroblob.wizardry.registry.WizardryPotions"
 #}
-zenClass MixinWizardryMuffle {
-    #mixin Static
+zenClass MixinMuffleRework {
+	#mixin Static
     #mixin Inject
     #{
     #    method: "registerPotion(Lnet/minecraftforge/registries/IForgeRegistry;Ljava/lang/String;Lnet/minecraft/potion/Potion;)V",
     #    at: { value: "RETURN" }
     #}
-    function addMuffleNoiseReduction(registry as IForgeRegistry, name as string, potion as Potion, ci as CallbackInfo) as void {
+	function addMuffleNoiseReduction(registry as IForgeRegistry, name as string, potion as Potion, ci as CallbackInfo) as void {
         if (name != "muffle") return;
         potion.registerPotionAttributeModifier(
             Attributes.VISIBILITY_REDUCTION,
