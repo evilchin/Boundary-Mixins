@@ -1,6 +1,7 @@
 //Hides potion effects that don't give off particles from the StatusWorks effect hud (by Mahghuuuls).
 //If you don't do this then set bonus potion effects will always be there.
 
+
 #loader mixin
 #sideonly client
 
@@ -11,9 +12,8 @@ import mixin.Operation;
 #{
 #    targets: "com.mahghuuuls.statusworks.client.PotionEntries"
 #}
-zenClass MixinStatusWorksPotionEntries {
 
-    // Treat ambient effects as if they have no visible particles.
+zenClass MixinStatusWorksPotionEntries {
     #mixin WrapOperation
     #{
     #    method: "shown",
@@ -29,7 +29,6 @@ zenClass MixinStatusWorksPotionEntries {
         return effect.doesShowParticles() && !effect.getIsAmbient();
     }
 
-    // Prevent the inventory-hidden setting from overriding the particle filter.
     #mixin ModifyArg
     #{
     #    method: "shown",
