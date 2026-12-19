@@ -48,7 +48,7 @@ zenClass MixinUniversalCooperation {
 #{
 # targets:"com.fantasticsource.dynamicstealth.DynamicStealth"
 #}
-zenClass MixinDSRemoveReverseWarning {
+zenClass MixinRemoveReverseWarning {
     #mixin Static
     #mixin WrapOperation
     #{
