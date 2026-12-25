@@ -1,5 +1,5 @@
-//Fixes Brume so that fog can get denser in biomes without rain during storms.
-//We do this by turning the can precipitate check off for rain and thundering checks.
+//Fixes Brume (by WinDanesz) so that fog can get denser in biomes without rain during storms.
+//We do this by turning the can precipitate check off for rain and thunder checks.
 //Also makes it so those biomes can now have effects tied to the newly gained fog,
 //by turning the can precipitate check off in effect application logic.
 
